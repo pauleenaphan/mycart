@@ -16,7 +16,7 @@ declare module "next-auth" {
 
 export const authConfig = {
   providers: [
-    DiscordProvider,
+    DiscordProvider({ issuer: "https://discord.com" }),
     Credentials({
       id: "guest",
       name: "Guest",
